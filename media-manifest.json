@@ -1,0 +1,205 @@
+{
+  "source": "https://roman-bytskevich-demos.petitebolt2.chatgpt.site/",
+  "status": "Media paths reported by browser inspection; binary contents not yet verified.",
+  "tracks": [
+    {
+      "title": "Balalaika",
+      "genre": "Hip-Hop / Country Rap",
+      "versions": [
+        {
+          "label": "Instrumental",
+          "path": "audio/balalaika-instrumental.mp3"
+        },
+        {
+          "label": "AI Vocal Demo",
+          "path": "audio/balalaika-ai-vocal-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Bullet — Demo",
+      "genre": "Hip-Hop",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/bullet-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "South — Demo",
+      "genre": "Hip-Hop",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/south-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "German",
+      "genre": "European Hip-Hop / Rap",
+      "versions": [
+        {
+          "label": "Instrumental",
+          "path": "audio/german-instrumental.mp3"
+        },
+        {
+          "label": "Vocal Demo · Third-party vocals",
+          "path": "audio/german-vocal-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "German 2 — Demo",
+      "genre": "German Hip-Hop / Rap",
+      "versions": [
+        {
+          "label": "Instrumental Demo",
+          "path": "audio/german-2-instrumental.mp3"
+        },
+        {
+          "label": "Vocal Demo",
+          "path": "audio/german-2-vocal-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Something Else — Demo",
+      "genre": "Hip-Hop",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/something-else-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Electro — Demo",
+      "genre": "Electronic",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/electro-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Disco — Demo",
+      "genre": "Disco",
+      "versions": [
+        {
+          "label": "Instrumental",
+          "path": "audio/disco-demo-v2.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Horror Intro — Demo",
+      "genre": "Horror-style intro",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/horror-intro-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Hate Being Here Without You",
+      "genre": "Pop",
+      "versions": [
+        {
+          "label": "Instrumental",
+          "path": "audio/lil-xeem-hate-being-here-without-u-instrumental.mp3"
+        },
+        {
+          "label": "Vocal Demo · Vocals by Lil Xeem",
+          "path": "audio/lil-xeem-hate-being-here-without-u-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Jesus Loves Me — Demo",
+      "genre": "Intro idea",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/intro-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Song 1 — Demo",
+      "genre": "Metal",
+      "versions": [
+        {
+          "label": "Instrumental Demo · AI drums",
+          "path": "audio/song-1-instrumental-ai-drums.mp3"
+        },
+        {
+          "label": "AI drums & vocals demo",
+          "path": "audio/song-1-ai-drums-vox.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Song 2 — Demo",
+      "genre": "Punk Rock",
+      "versions": [
+        {
+          "label": "Instrumental Demo · AI drums",
+          "path": "audio/song-2-instrumental-ai-drums.mp3"
+        },
+        {
+          "label": "AI drums & vocals demo",
+          "path": "audio/song-2-ai-demo-v2.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Song 3 — Demo",
+      "genre": "Metal",
+      "versions": [
+        {
+          "label": "Instrumental Demo · AI drums",
+          "path": "audio/song-3-instrumental-ai-drums.mp3"
+        },
+        {
+          "label": "AI drums & vocals demo",
+          "path": "audio/song-3-ai-drums-vox.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Song 4 — Demo",
+      "genre": "Metal",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/song-4-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Whiskey Blues — Demo",
+      "genre": "Blues",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/whiskey-blues-demo.mp3"
+        }
+      ]
+    },
+    {
+      "title": "The Cult Inspired — Demo",
+      "genre": "Rock · The Cult-inspired",
+      "versions": [
+        {
+          "label": "Demo",
+          "path": "audio/the-cult-inspired-demo.mp3"
+        }
+      ]
+    }
+  ],
+  "portrait": "roman-portrait.jpg"
+}
